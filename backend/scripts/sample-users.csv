@@ -1,0 +1,9 @@
+username,password,role,attendancePercentage
+admin,admin123,admin,
+teacher1,teacher123,teacher,
+teacher2,teacher456,teacher,
+student_eligible,student123,student,92
+student_ineligible,student456,student,68
+another_student,student789,student,85
+
+
